@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>നിറയേ · Niraye — a fan page for the song from Bouma</title>
+<meta name="description" content="A fan page for “Niraye”, a song from the Malayalam film Bouma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Malayalam:wght@400;700&family=Noto+Sans+Malayalam:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --dusk: #141a2b;
+    --mist: #232d45;
+    --flame: #f2b66d;
+    --paper: #efe6d6;
+    --quiet: #a3abc0;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--dusk);
+    color: var(--paper);
+    font-family: "Noto Sans Malayalam", "Segoe UI", system-ui, sans-serif;
+    line-height: 1.8;
+    font-size: 1.05rem;
+  }
+  a { color: var(--flame); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--flame); outline-offset: 3px; }
+
+  /* Hero: the title lit by a single lamp glow */
+  .hero {
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background:
+      radial-gradient(ellipse 60% 45% at 50% 52%, rgba(242,182,109,.20), transparent 70%),
+      linear-gradient(to bottom, var(--mist), var(--dusk) 85%);
+  }
+  .hero h1 {
+    margin: 0;
+    font-family: "Noto Serif Malayalam", serif;
+    font-weight: 700;
+    font-size: clamp(4.5rem, 20vw, 11rem);
+    line-height: 1.25;
+    color: var(--paper);
+    text-shadow: 0 0 40px rgba(242,182,109,.55), 0 0 90px rgba(242,182,109,.25);
+    animation: breathe 6s ease-in-out infinite;
+  }
+  @keyframes breathe {
+    0%, 100% { text-shadow: 0 0 30px rgba(242,182,109,.40), 0 0 70px rgba(242,182,109,.18); }
+    50%      { text-shadow: 0 0 46px rgba(242,182,109,.70), 0 0 110px rgba(242,182,109,.32); }
+  }
+  .hero p { margin: .25rem 0 0; color: var(--quiet); font-size: 1.15rem; }
+  .hero .film { color: var(--paper); }
+  .btn {
+    display: inline-block;
+    margin-top: 2.25rem;
+    padding: .8rem 1.6rem;
+    border: 1.5px solid var(--flame);
+    border-radius: 999px;
+    color: var(--flame);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background .2s, color .2s;
+  }
+  .btn:hover { background: var(--flame); color: var(--dusk); }
+
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  h2 {
+    font-family: "Noto Serif Malayalam", serif;
+    font-weight: 400;
+    font-size: 1.6rem;
+    margin: 3.5rem 0 .75rem;
+  }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0 0 1rem; }
+  .note {
+    border-left: 3px solid var(--flame);
+    padding: .25rem 0 .25rem 1rem;
+    color: var(--quiet);
+  }
+  footer {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+    color: var(--quiet);
+    font-size: .9rem;
+    border-top: 1px solid var(--mist);
+  }
+  .video { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--mist); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1rem; }
+  h3 { font-size: 1rem; font-weight: 500; color: var(--quiet); margin: 1.5rem 0 .25rem; }
+  dl { margin: 0; display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr; gap: .35rem 1.25rem; }
+  dt { color: var(--quiet); }
+  dd { margin: 0; }
+  @media (max-width: 30rem) {
+    dl { grid-template-columns: 1fr; gap: 0; }
+    dd { margin-bottom: .6rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero h1 { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div>
+    <h1>നിറയേ</h1>
+    <p>Niraye &mdash; a song from the film <span class="film">Bouma</span></p>
+    <a class="btn" href="#listen">Listen to the official release</a>
+  </div>
+</header>
+
+<main>
+  <h2>About the song</h2>
+  <p>“Niraye” is a quiet evening song about feelings that go unsaid. It stays with the ache of distance and the hope of being understood without words. Love appears in it as a small, steady light that keeps someone company along the way.</p>
+  <p>This is an unofficial fan page, made by a listener who wanted a place to share the song.</p>
+
+  <h2 id="listen">Listen</h2>
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/H_p8CLYJdl4" title="Niraye (From Bouma) — official release by Touch Music" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p class="links">
+    <a href="https://www.youtube.com/watch?v=H_p8CLYJdl4" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.youtube.com/playlist?list=OLAK5uy_mKcbsYA6f31DoJjCC8V5JH_jWlBBloPw4" target="_blank" rel="noopener">YouTube Music</a>
+    <a href="https://music.apple.com/us/album/niraye-from-bouma-single/6835873231" target="_blank" rel="noopener">Apple Music</a>
+  </p>
+
+  <h2>Credits</h2>
+  <h3>Song</h3>
+  <dl>
+    <dt>Music</dt><dd>Christo Xavier</dd>
+    <dt>Vocals</dt><dd>Sangeetha</dd>
+    <dt>Lyrics</dt><dd>Vaisakh Sugunan</dd>
+    <dt>Label</dt><dd><a href="https://touchmusic.in/" target="_blank" rel="noopener">Touch Music</a></dd>
+    <dt>Digital partner</dt><dd>Warner Music India</dd>
+  </dl>
+  <h3>Film</h3>
+  <dl>
+    <dt>Production</dt><dd>Atus Films</dd>
+    <dt>Produced by</dt><dd>Bassam Kadhiyar</dd>
+    <dt>Written and directed by</dt><dd>Rejin S Babu</dd>
+    <dt>Cinematography</dt><dd>Sharan Velayudhan</dd>
+    <dt>Final mix</dt><dd>Rajakrishnan MR</dd>
+    <dt>Additional percussion programming</dt><dd>Yadhunandhan B</dd>
+    <dt>One man quartet</dt><dd>Sravan Krishnakumar</dd>
+    <dt>Starring</dt><dd>Dileesh Pothen, Sagar Surya, Revathy Sharma, Vineeth, Aditi Balan, Lena, Mokksha, Vijay Babu, Madhupal and others</dd>
+  </dl>
+
+  <h2>Lyrics</h2>
+  <p class="note">The lyrics will be added here once the rights holders give permission. Until then, please listen to the song through the official release above.</p>
+</main>
+
+<footer>
+  <p>Follow the label: <a href="https://www.facebook.com/touchmusicindia/" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.instagram.com/touchmusicindia/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://touchmusic.in/" target="_blank" rel="noopener">Website</a></p>
+  This fan page is not affiliated with the makers of Bouma. All rights to the song belong to their respective owners. If you are a rights holder and want anything changed or removed, please get in touch with the page owner.
+</footer>
+
+</body>
+</html>
